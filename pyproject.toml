@@ -1,0 +1,14 @@
+[project]
+name = "forge-ai"
+version = "0.1.0"
+description = "A lightweight AI coding assistant."
+requires-python = ">=3.11"
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]python -m forge
