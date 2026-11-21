@@ -1,17 +1,17 @@
 import requests
 
 from forge.ai.backend import AIBackend
+from forge.config.settings import load_config
 
 
 class OllamaBackend(AIBackend):
 
-    def __init__(
-        self,
-        model: str = "qwen2.5-coder:1.5b",
-        url: str = "http://localhost:11434",
-    ):
-        self.model = model
-        self.url = url
+    def __init__(self):
+
+        config = load_config()
+
+        self.model = config["model"]
+        self.url = config["url"]
 
 
     def generate(self, prompt: str) -> str:
